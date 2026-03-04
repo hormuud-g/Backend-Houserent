@@ -1,0 +1,20 @@
+module.exports = [
+  'Hamarweyne',
+  'Shibis',
+  'Daynile',
+  'Wadajir',
+  'Hodan',
+  'Kaxda',
+  'Yaaqshiid',
+  'Bondhere',
+  'Abdi-Aziz',
+  'Madina',
+  'Waberi',
+  'Heliwaa',
+  'Howlwadaag',
+  'Warshadaha',
+  'Taleex',
+  'Siinaay',
+  'Boondheere',
+  'Cabdicasiis'
+];

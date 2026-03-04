@@ -1,0 +1,18 @@
+2. Request Configuration (Postman Steps)
+Follow these 5 specific steps to test the API:
+
+Set Method to POST: Change the dropdown from GET to POST.
+
+Enter URL: Type http://localhost:5000/api/uploads.
+
+Go to Body Tab: Select the Body tab below the URL bar.
+
+Select form-data: Click the radio button for form-data.
+
+Configure the Key/Value:
+
+KEY: Type exactly file (This must match your code: .single('file')).
+
+KEY TYPE: Hover over the right side of the Key cell and change Text to File.
+
+VALUE: Click Select Files and choose your image (e.g., download.jpg).
